@@ -73,9 +73,9 @@
   <body>
     <main>
       <h1>Privacy Policy — TubeSide Notes</h1>
-      <p class="meta">Effective Date: December 11, 2026 &nbsp;|&nbsp; Publisher: TubeSide Studio</p>
+      <p class="meta">Effective Date: December 13, 2026 &nbsp;|&nbsp; Publisher: TubeSide Studio</p>
 
-      <h2>1. Summary (100% Local-First)</h2>
+      <h2>1. Summary (Local-First)</h2>
       <p>
         TubeSide Notes is designed with privacy as its core principle. All notes, timestamps,
         video frame screenshots, and user preferences created with TubeSide Notes are stored
@@ -84,7 +84,8 @@
       </p>
       <p>
         <strong>We do not collect, transmit, sell, or share any personal data, browsing history,
-        analytics, or user notes</strong> to any developer server or third party.
+        analytics, or user notes</strong> to any developer server or analytics service (see Section 4
+        regarding YouTube video thumbnails).
       </p>
 
       <h2>2. Data Stored Locally on Your Device</h2>
@@ -94,8 +95,8 @@
         <li>Your local extension preferences (timestamp offset and auto-pause setting).</li>
       </ul>
       <p>
-        You can export a full JSON backup of your data at any time from the Side Panel. Note that
-        uninstalling the extension deletes locally stored browser data, so please export a backup
+        You can export all data as a JSON file at any time from the Side Panel. Note that
+        uninstalling the extension deletes locally stored browser data, so please export your data
         before uninstalling.
       </p>
 
@@ -103,12 +104,20 @@
       <ul>
         <li><code>sidePanel</code>: Displays the TubeSide Notes study notebook in Chrome's built-in Side Panel without modifying YouTube's web page UI.</li>
         <li><code>storage</code> / <code>unlimitedStorage</code>: Saves your preferences, notes, and screenshots locally in your browser.</li>
-        <li><code>activeTab</code> / <code>scripting</code> / <code>youtube.com</code> host permission: Reads the active YouTube video's title and playback time, jumps to clicked timestamps, controls playback (play/pause, ±5s) from the Side Panel, and captures video frames when you click "+ Screenshot".</li>
+        <li><code>activeTab</code> / <code>scripting</code> / <code>youtube.com</code> host permission: Reads the active YouTube video's title and playback time, jumps to clicked timestamps, controls playback (play/pause, ±5s) from the Side Panel, and captures video frames when you click "Screenshot".</li>
       </ul>
 
-      <h2>4. Third-Party Services &amp; Affiliation</h2>
+      <h2>4. Video Thumbnails, Third-Party Services &amp; Affiliation</h2>
       <p>
-        TubeSide Notes v1.0 does not communicate with any external server or analytics service.
+        <strong>Video thumbnails.</strong> When you open the "All Notes" list, the extension loads
+        each saved video's thumbnail directly from YouTube's image server (<code>i.ytimg.com</code>).
+        Like any image request, this sends the video ID (part of the image URL) and your IP address
+        to Google, under Google's Privacy Policy. No referrer is sent, and nothing is sent to the
+        developer. Your notes and screenshots are never transmitted.
+      </p>
+      <p>
+        TubeSide Notes does not communicate with any developer server or analytics service — external
+        network requests are limited strictly to loading video thumbnails as described above.
         TubeSide Notes is an independent browser extension created by TubeSide Studio and is
         <strong>not affiliated with, endorsed by, or sponsored by YouTube or Google LLC</strong>.
       </p>
@@ -122,25 +131,28 @@
       <hr />
 
       <h1>プライバシーポリシー — TubeSide Notes</h1>
-      <p class="meta">施行日：2026年12月11日 &nbsp;|&nbsp; 提供元：TubeSide Studio</p>
+      <p class="meta">施行日：2026年12月13日 &nbsp;|&nbsp; 提供元：TubeSide Studio</p>
 
-      <h2>1. 基本方針（100%ローカル保存）</h2>
+      <h2>1. 基本方針（ローカル保存）</h2>
       <p>
         TubeSide Notes で作成されたメモ、タイムスタンプ、動画スクリーンショット、および設定情報は、
         すべて<strong>ユーザー自身のChromeブラウザ内（IndexedDB および <code>chrome.storage.local</code>）のみに保存</strong>されます。
-        開発者サーバーや外部の第三者へ個人情報・閲覧履歴・メモ内容・アクセス解析データを送信、収集、販売することは一切ありません。
+        開発者サーバーや解析サービスへ個人情報・閲覧履歴・メモ内容・アクセス解析データを送信、収集、販売することは一切ありません。
+      </p>
+      <p>
+        <strong>動画サムネイルについて</strong>：「すべてのノート」一覧を開くと、保存した動画のサムネイル画像をYouTubeの画像サーバー（<code>i.ytimg.com</code>）から直接読み込みます。このとき、画像のURLに含まれる動画IDと、通常のWeb通信と同じくIPアドレスがGoogleに届きます（Googleのプライバシーポリシーが適用されます）。リファラーは送らず、開発者には何も届きません。メモの本文やスクリーンショットが送信されることはありません。
       </p>
 
       <h2>2. 権限の利用目的</h2>
       <ul>
         <li><code>sidePanel</code>：YouTubeの画面を一切変更せず、Chrome標準のサイドパネルに学習ノートを表示するため。</li>
         <li><code>storage</code> / <code>unlimitedStorage</code>：メモ・スクショ・設定をブラウザ内へ安全に保存するため。</li>
-        <li><code>activeTab</code> / <code>scripting</code> / <code>youtube.com</code>：視聴中YouTube動画のタイトル・再生時間の取得、クリック時の時刻ジャンプ、サイドパネルからの再生/停止・±5秒操作、および「+ スクショ」実行時のフレーム取得のため。</li>
+        <li><code>activeTab</code> / <code>scripting</code> / <code>youtube.com</code>：視聴中YouTube動画のタイトル・再生時間の取得、クリック時の時刻ジャンプ、サイドパネルからの再生/停止・±5秒操作、および「スクショ」実行時のフレーム取得のため。</li>
       </ul>
 
       <h2>3. 免責・独立性について</h2>
       <p>
-        拡張機能をアンインストールするとブラウザ内のローカルデータは削除されます。必要な場合は事前にサイドパネルからバックアップを保存してください。
+        拡張機能をアンインストールするとブラウザ内のローカルデータは削除されます。必要な場合は事前にサイドパネルから「全データ書き出し」を実行してください。
         なお、TubeSide Notes は TubeSide Studio による独立した拡張機能であり、YouTube または Google LLC と提携・公認されたものではありません。
       </p>
 
